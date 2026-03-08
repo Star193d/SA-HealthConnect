@@ -1,0 +1,5 @@
+{
+  "name": "SA HealthConnect",
+  "description": "Unified tracking system for South African hospitals integrating HPRS, Netcash billing, and FHIR EHR.",
+  "requestFramePermissions": []
+}
